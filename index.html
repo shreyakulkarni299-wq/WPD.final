@@ -1,0 +1,378 @@
+<html>
+<head>
+    <title>WPD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+</head>
+
+<style>
+    .html
+    {
+        scroll-behavior: smooth;
+    }
+body
+{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwjdCduIfzp4fl8TGNJPtOkKGUYJ0UrIO7jg&s');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-family: 'Georgia';
+    height: auto;
+}
+
+/* ✅ NAVBAR ADDED */
+.navbar {
+    width: 100%;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    margin: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: orange;
+}
+
+.header
+{
+    font-weight: bold ;
+    font-size: 20px;
+    font-family:Verdana;
+}
+*
+{
+    box-sizing: border-box;
+}
+.container
+{ 
+    padding: 10px;
+    background-color:rgba(255, 255, 255, 0.30);
+    border-radius:10px;
+    height: auto;
+    max-width: 1200px;
+    width: 100%;
+    color:rgb(31, 30, 30);
+    padding: 30px;
+    font-size: 22px;
+    font-family: 'Georgia';
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.gallery
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    color: black;
+}
+.gallery p
+{
+   font-size: 18px;
+}
+
+.img
+{
+    border: 1px solid rgb(133, 128, 128);
+    border-radius: 7px;
+    transition: all 0.3s ease;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    width: 90%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.img:hover
+{
+    transform: scale(1.1);
+}
+
+p
+{
+    text-align: center;
+    font-weight: bold;
+    color:rgb(26, 24, 24);
+    text-decoration: none;
+    margin-bottom: 40px;
+    font-size: 22px;
+    font-family: 'Georgia';
+}
+
+a
+{
+    text-decoration: none;
+}
+
+marquee
+{
+  color: blanchedalmond;
+  font-family:'fantasy';
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  height: 50px;
+}
+
+h1
+{
+    transition: all 0.2 ease;
+}
+
+h1:hover
+{
+    transform: scale(1.1);
+}
+
+h2
+{
+    transition: all 0.2 ease;
+}
+
+h2:hover
+{
+    transform: scale(1.1);
+}
+
+.feature { 
+  width: 100%;
+  padding: 80px 20px;
+  background: linear-gradient(120deg, #e9b457, #bea368);
+  text-align: center;
+  color: #fff;
+}
+
+.feature h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.feature p {
+  max-width: 800px;
+  margin: auto;
+  opacity: 0.9;
+  font-size: 1.1rem;
+  line-height: 1.6; 
+}
+
+.feature:hover {
+  background: linear-gradient(120deg, #dbad87, #dfa779);
+  transition: 0.4s ease;
+}
+
+.hero 
+{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content {
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.btn {
+  text-decoration: none;
+  background: #d4a373;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #b08968;
+}
+.footer
+{
+   background-color: #c08657f3;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-weight: bold;
+    font-family: Verdana;
+}
+@media (max-width: 576px) {
+
+    /* NAVBAR */
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    /* HERO */
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* CONTAINER */
+    .container {
+        width: 95%;
+        height: auto;
+    }
+
+    /* GALLERY */
+    .gallery {
+       grid-template-columns:repeat(2,1fr);
+    }
+    .gallery p
+    {
+        font-size: 14px;
+    }
+    .img {
+        width: 90%;
+        height: auto;
+    }
+
+    /* FEATURE */
+    .feature h2 {
+        font-size: 26px;
+    }
+
+    .feature p {
+        font-size: 16px;
+    }
+}
+</style>
+
+<body>
+
+<!-- ✅ NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo">LuxeNest</h2>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#decor">Decor</a></li>
+  </ul>
+</nav>
+
+<!-- YOUR ORIGINAL CODE STARTS -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Transform Your Space Into Something Beautiful</h1>
+    <p>Explore modern, cozy & stylish home decor ideas for every corner of your home.</p>
+    <a href="#decor" class="btn">Explore Ideas</a>
+  </div>
+</section>
+
+<hr width="100%">
+<br>
+
+<div class="container" id="decor">
+    <h2>DREAM SPACES </h2>
+    <hr>
+    <h1 style=" font-family: Verdana;font-size: 20px;"><i>"Design your space , design your life "</i></h1><br>
+
+    <div class="gallery">
+        <a href="LIVING.html">
+        <img src="https://t4.ftcdn.net/jpg/04/96/64/77/360_F_496647702_KKitPWVXrmM7GTLct8CURFpvHHdshxE9.jpg" class="img" >
+       <p>LIVING ROOM DECOR</p>
+        </a>
+       
+        <a href="BEDROOM.html">
+        <img src="https://images.kreatecube.com/usefull/vendor/27232/Gallery/11702.jpg" class="img" >
+       <p>BEDROOM DECOR</p>
+        </a>
+        
+        <a href="KITCHEN.html">
+        <img src="https://cdn.pixabay.com/photo/2017/07/09/03/19/home-2486092_1280.jpg" class="img" >
+       <p>KITCHEN DECOR</p>
+        </a>
+      
+        <a href="DINING.html">
+        <img src="https://media.architecturaldigest.com/photos/655396839744b2eda400b21d/16:9/w_6736,h_3789,c_limit/Hoedemaker%20Pffeifer_credit_%20Haris%20Kenjar_1.jpg" class="img" >
+       <p>DINING ROOM DECOR</p>
+        </a>
+        
+        <a href="ENTARANCE.html">
+        <img src="https://i.ytimg.com/vi/JIbLbU9ofyQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCPYsBoAS77Bd59QD_F0ehMdO-VYQ" class="img"  >
+          <p>ENTRANCE / HALLWAY DECOR</p>
+        </a>
+       
+        <a href="BALCONY.html">
+        <img src="https://assets.architecturaldigest.in/photos/62e1222e9e358822d96a421b/master/pass/5%20balcony%20design%20ideas%20to%20create%20a%20cozy%20outdoor%20space%20during%20the%20monsoon.jpg" class="img" >
+       <p>BALCONY / OUTDOOR DECOR</p>
+        </a>  
+    </div>
+
+    <br>
+
+    <marquee direction="right" scrollcount="3">
+    <p><b>Thankyou for visiting my page</b></p>
+    </marquee>
+      
+</div>
+
+<section class="feature" id="about">
+    <h2>Why Chosse US?</h2>
+    <p>
+        We blend luxury aesthetics with functional design to craft spaces that feel both elegant and personal.<br>
+        Every detail is curated to reflect sophistication, comfort, and modern living.<br>
+        Contact us-7588790961
+    </p>
+</section>
+<footer class="footer">
+    <p>DESIGNED BY SHREYA KULKARNI</p>
+</footer>
+
+</body>
+</html>
